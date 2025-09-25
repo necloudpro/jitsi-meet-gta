@@ -151,7 +151,7 @@ body.welcome-page {
                     padding-left: 10px;
 
                     &.focus-visible {
-                        outline: auto 2px #005fcc;
+                        outline: auto 2px #daa520;
                     }
                 }
             }
@@ -188,16 +188,16 @@ body.welcome-page {
         }
 
         .tab-buttons {
-            background-color: #c7ddff;
+            background-color: #fcd975;
             border-radius: 6px;
-            color: #0163FF;
+            color: #daa520;
             font-size: 0.875rem;
             line-height: 1.125rem;
             margin: 4px;
             display: $welcomePageTabButtonsDisplay;
 
             [role="tab"] {
-                background-color: #c7ddff;
+                background-color: #dcdad5;
                 border-radius: 7px;
                 cursor: pointer;
                 display: $welcomePageTabDisplay;
@@ -221,7 +221,7 @@ body.welcome-page {
         font-size: 0.875rem;
         background: $welcomePageButtonBg;
         border-radius: 3px;
-        color: #FFFFFF;
+        color: #040404;
         cursor: pointer;
         padding: 16px 20px;
         transition: all 0.2s;
@@ -308,7 +308,7 @@ body.welcome-page {
         }
 
         &--blue {
-            background: #D5E5FF;
+            background: #dcdad6;
         }
 
         &--grey {
